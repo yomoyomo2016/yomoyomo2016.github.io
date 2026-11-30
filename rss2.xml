@@ -6,9 +6,24 @@
     <description>.w.</description>
     <language>zh-TW</language>
     <copyright>All rights reserved 2026, よも</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 15:50:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:55:48 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <atom:link href="https://yomo-kawaii.idv.tw/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>議員候選人的志工都在做些什麼</title>
+      <link>https://yomo-kawaii.idv.tw/2026/11/27/%E8%AD%B0%E5%93%A1%E5%80%99%E9%81%B8%E4%BA%BA%E7%9A%84%E5%BF%97%E5%B7%A5%E9%83%BD%E5%9C%A8%E5%81%9A%E4%BA%9B%E4%BB%80%E9%BA%BC/</link>
+      <description>(本文章書寫中)</description>
+      <author>よも</author>
+      <category domain="https://yomo-kawaii.idv.tw/categories/%E9%9B%9C%E8%A8%98/">雜記</category>
+      <category domain="https://yomo-kawaii.idv.tw/tags/%E7%A9%BA%E9%96%93/">空間</category>
+      <category domain="https://yomo-kawaii.idv.tw/tags/%E5%AD%98%E5%9C%A8/">存在</category>
+      <category domain="https://yomo-kawaii.idv.tw/tags/%E6%8A%97%E7%88%AD/">抗爭</category>
+      <category domain="https://yomo-kawaii.idv.tw/tags/%E6%94%BF%E6%B2%BB/">政治</category>
+      <pubDate>Thu, 26 Nov 2026 19:23:07 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<img class="postcover" alt="Post Cover" src="https://cdn.jsdelivr.net/gh/yomoyomo2016/img@main/img/20261119_161135.jpg"><p>(本文章書寫中)</p><h2 id="彈藥庫補充"><a href="#彈藥庫補充" class="headerlink" title="彈藥庫補充"></a>彈藥庫補充</h2><h2 id="站路口"><a href="#站路口" class="headerlink" title="站路口"></a>站路口</h2><h2 id="車掃"><a href="#車掃" class="headerlink" title="車掃"></a>車掃</h2><h2 id="為什麼想來當志工"><a href="#為什麼想來當志工" class="headerlink" title="為什麼想來當志工"></a>為什麼想來當志工</h2>]]>
+      </content:encoded>
+    </item>
     <item>
       <title>關於我ㄉ部落格文章</title>
       <link>https://yomo-kawaii.idv.tw/2026/11/27/%E9%97%9C%E6%96%BC%E6%88%91%E3%84%89%E9%83%A8%E8%90%BD%E6%A0%BC%E6%96%87%E7%AB%A0/</link>
@@ -21,7 +36,7 @@
       <category domain="https://yomo-kawaii.idv.tw/tags/Hexo/">Hexo</category>
       <pubDate>Thu, 26 Nov 2026 19:22:12 GMT</pubDate>
       <content:encoded>
-        <![CDATA[<div class="note green"><p>這是我在「<a href="https://blogblog.club/party/">BlogBlog 同樂會 - 2026 年 11 月</a>」的投稿文章。本月主題是「<a href="https://blog.giveanornot.com/blogblogparty-blog-posts">部落格文章（與他們的產地）</a>」，由 <a href="https://blog.giveanornot.com/">資工小廢物 - JN</a> 主持。如果你有自己的部落格，歡迎一起來參加！</p></div><!-- 顏色: pink / yellow / blue / green / purple / light --><h2 id="開始的原因"><a href="#開始的原因" class="headerlink" title="開始的原因"></a>開始的原因</h2><p>一開始是在 Mastodon 看到 JN 的部落格，詳細各位可以去看看我的<a href="https://yomo-kawaii.idv.tw/2026/09/30/%E6%AD%A1%E8%BF%8E%E4%BE%86%E5%88%B0%E5%85%A8%E6%96%B0%E9%96%8B%E5%BC%B5%E7%9A%84%E5%B0%8F%E7%AA%A9/">第一篇文章</a></p><span class="mask 1" type="theme">JN 宇宙誕生 (X)</span><p>和使用聯邦宇宙的平台一樣，開始架設部落格也是想要試圖逃離大型的社群平台，擁有屬於自己的空間，讓我個人的作品有新的地方可以放置，並把一些之前上課寫的摘要和作業也一起放進來，某種程度上也是希望自己能夠有更多文字產出吧 (無論是 Memo、文章、心得、日記還是小說或歌詞)</p><h2 id="部落格的生產過程"><a href="#部落格的生產過程" class="headerlink" title="部落格的生產過程"></a>部落格的生產過程</h2><p>這個部落格是使用 Hexo 架設，是用指令來編輯、生成 html 和網站的一個系統 (所以我還是完全不懂程式碼 ww)，當時尋找了許多不同的主題，想找比較可愛一點的風格，最後決定使用現在這個貓貓 theme~</p><p>選擇了主題之後，花了很多時間靠 gemini 來修改成想要的版面，主頁也新增了許多區域 (歌詞、電郵訂閱等等)，畢竟是自己的空間，還是想要用好一點再公開 (??</p><p>寫出一篇文章，首先要先在電腦的終端機讀取網站資料夾，然後打指令生成一篇新文章，在編輯完文章之後再打指令生成、公開到 github 上，通常我在發布前也會先打預覽指令在電腦上面確認文章的顯示有沒有問題</p><p>至於文章是怎麼編輯的呢?<br>在這篇文章之前居然是用 VS code 寫的 www<br>因為在佈置版面和網站的時候就有用到 VS code，所以寫文章的時候就順勢拿來用了，目前剛換成用 Obsidian 來寫，在調文章屬性方面真的方便很多，終於不用每次都要自己寫成 Markdown 格式了，如果有其他推薦適合用來寫 blog 的軟體也歡迎跟我說!!</p><h2 id="為什麼懶得更新"><a href="#為什麼懶得更新" class="headerlink" title="為什麼懶得更新?"></a>為什麼懶得更新?</h2>]]>
+        <![CDATA[<div class="note green"><p>這是我在「<a href="https://blogblog.club/party/">BlogBlog 同樂會 - 2026 年 11 月</a>」的投稿文章。本月主題是「<a href="https://blog.giveanornot.com/blogblogparty-blog-posts">部落格文章（與他們的產地）</a>」，由 <a href="https://blog.giveanornot.com/">資工小廢物 - JN</a> 主持。如果你有自己的部落格，歡迎一起來參加！</p></div><!-- 顏色: pink / yellow / blue / green / purple / light --><h2 id="開始的原因"><a href="#開始的原因" class="headerlink" title="開始的原因"></a>開始的原因</h2><p>一開始是在 Mastodon 看到 JN 的部落格，詳細各位可以去看看我的<a href="https://yomo-kawaii.idv.tw/2026/09/30/%E6%AD%A1%E8%BF%8E%E4%BE%86%E5%88%B0%E5%85%A8%E6%96%B0%E9%96%8B%E5%BC%B5%E7%9A%84%E5%B0%8F%E7%AA%A9/">第一篇文章</a></p><span class="mask " type="0">JN 宇宙誕生 (X)</span><p>和使用聯邦宇宙的平台一樣，開始架設部落格也是想要試圖逃離大型的社群平台，擁有屬於自己的空間，讓我個人的作品有新的地方可以放置，並把一些之前上課寫的摘要和作業也一起放進來，某種程度上也是希望自己能夠有更多文字產出吧 (無論是 Memo、文章、心得、日記還是小說或歌詞)，順便磨練一下學術的思考與生產……。</p><h2 id="部落格的生產過程"><a href="#部落格的生產過程" class="headerlink" title="部落格的生產過程"></a>部落格的生產過程</h2><p>這個部落格是使用 Hexo 架設，是用指令來編輯、生成 html 和網站的一個系統 (所以我還是完全不懂程式碼 ww)，當時尋找了許多不同的主題，想找比較可愛一點的風格，最後決定使用現在這個貓貓 theme~</p><p>選擇了主題之後，花了很多時間靠 gemini 來修改成想要的版面，主頁也新增了許多區域 (歌詞、電郵訂閱等等)，畢竟是自己的空間，還是想要用好一點再公開 (??</p><p>寫出一篇文章，首先要先在電腦的終端機讀取網站資料夾，然後打指令生成一篇新文章，在編輯完文章之後再打指令生成、公開到 github 上，通常我在發布前也會先打預覽指令在電腦上面確認文章的顯示有沒有問題</p><p>至於文章是怎麼編輯的呢?<br>在這篇文章之前居然是用 VS code 寫的 www<br>因為在佈置版面和網站的時候就有用到 VS code，所以寫文章的時候就順勢拿來用了，目前剛換成用 Obsidian 來寫，在調文章屬性方面真的方便很多，終於不用每次都要自己寫成 Markdown 格式了，如果有其他推薦適合用來寫 blog 的軟體也歡迎跟我說!!</p><p>圖片的部份之前是直接放在部落格裡面，現在新開了一個 Github+PicGO 的圖床，還發現 Obsidian 可以直接連結 PicGO，只要複製貼上就能直接上傳到 Github，之前用來寫質性研究的時候完全沒想到筆記軟體還能這樣使用，感覺我的部落格又進化了一點呢。</p><h2 id="為什麼懶得更新"><a href="#為什麼懶得更新" class="headerlink" title="為什麼懶得更新?"></a>為什麼懶得更新?</h2><p>如同各位讀者所見，我更新文章的速度非常慢，我覺得之前 VS code 的介面應該影響蠻大的，再加上需要花一些時間靜下心坐在電腦前 (我的寫作速度也沒有到非常快)，各種原因導致我懶得更新…</p><p>我的一些廢文或比較瑣碎的文字比較會放在 Mastodon，但我想應該可以嘗試多發一點隨性的文，<a href="https://blog.nudoragon.com/">效仿龍女把部落格當成社群在發 (X)</a>，不過我還是只能用電腦打指令、發佈才能更新，所以可以很合理的當作懶得更新的理由 (誤</p><p>希望之後多更新… 應該說其實有很多想更新的但還沒寫，不過也不用到太有壓力就是了，沒有立志要成為什麼宇宙，我想這才是部落格這個空間的意義吧，不是為了求瀏覽次數，而是透過和社群不一樣的方式與其他部落格連結、和格友交流，是以自己為主角的空間，要寫什麼就像社群平台一樣隨性，除了讓自己不用接觸到他人關注的提醒、靜下心來好好思考之外，部落格這個空間的產生也更能保留自己的特色，在不同的空間中也能看到各種不同的個性，這些空間的連結又創造出了更多空間和宇宙，真的非常神奇呢!</p>]]>
       </content:encoded>
     </item>
     <item>
@@ -323,22 +338,6 @@
       <pubDate>Thu, 05 Dec 2024 17:58:00 GMT</pubDate>
       <content:encoded>
         <![CDATA[<div class="lyrics-layout"><p>尚未甦醒的 早晨<br>錯過了不想面對的  書本</p><p>身處黑暗中 無數的光線灑向自身<br>為何心理 充滿沒有原因的傷痕<br>總是在踏入絕境前回過神<br>身處結構中 無數的要求壓向自身<br>該如何研究 填滿空虛的一個人<br>總是在社會學習當個正常人</p><p>在規則中我們學會了批判卻依然被教訓<br>批判中我們迷失在矛盾無法前進<br>從未闔上的 靈魂<br>漂浮著充滿無力的 淚痕</p><p>請正確 計算出 計算出<br>計算出 我的心<br>人群中 我的聲音<br>成為「數字」了嗎?<br>請隨意 去猜測 去猜測<br>去猜測 我的心<br>你心中 我的聲音<br>被他人「分析」了嗎?<br>在測量屬於我的情緒前<br>在檢驗屬於我的理論前<br>請先讓我呼吸吧</p><p>身處光芒中 無數的黯淡滲入自身<br>為何心理 充滿世界期待的標準<br>總是在步入夢境前回過神<br>身處客觀中 顯著的殘骸倒向全身<br>該如何假設 填滿數字的每個人<br>總是在正常中學會成為<br>怎樣的人?……</p><p>請正確 計算出 計算出<br>計算出 我的心<br>人群中 我的聲音<br>成為「數字」了嗎?<br>請隨意 去猜測 去猜測<br>去猜測 我的心<br>你心中 我的聲音<br>被他人「分析」了嗎?<br>在否定屬於我的情緒前<br>在尋找屬於我的理論前<br>請先讓我呼吸吧</p></div>]]>
-      </content:encoded>
-    </item>
-    <item>
-      <title>研究明明是無力改變的社會</title>
-      <link>https://yomo-kawaii.idv.tw/2024/11/15/%E7%A0%94%E7%A9%B6%E6%98%8E%E6%98%8E%E6%98%AF%E7%84%A1%E5%8A%9B%E6%94%B9%E8%AE%8A%E7%9A%84%E7%A4%BE%E6%9C%83/</link>
-      <description>
-        <![CDATA[<div class="lyrics-layout">
-
-<p>想消失的每一天<br>我們都在生活的牢籠裡面<br>明明是無力改變的現實<br>卻必須獨自前進 黎明的草原<br>讓 難受的 痛苦的 全都<br>悶在心裡面</p>
-<p>墜落了 卻依然偽裝著<br>蜷縮在角落的心早]]>
-      </description>
-      <author>よも</author>
-      <category domain="https://yomo-kawaii.idv.tw/categories/%E6%AD%8C%E8%A9%9E/">歌詞</category>
-      <pubDate>Thu, 14 Nov 2024 21:29:00 GMT</pubDate>
-      <content:encoded>
-        <![CDATA[<div class="lyrics-layout"><p>想消失的每一天<br>我們都在生活的牢籠裡面<br>明明是無力改變的現實<br>卻必須獨自前進 黎明的草原<br>讓 難受的 痛苦的 全都<br>悶在心裡面</p><p>墜落了 卻依然偽裝著<br>蜷縮在角落的心早已冰冷了<br>地平線上的光 驅散不了心中的雨</p><p>風輕撫著傷 你觸碰著我<br>挑動著躁動不安的慾<br>活著的慾望被誘惑了嗎？<br>治療著四分五裂的鬱<br>傳遞的溫暖被吸收了嗎？</p><p>僅是在幻想中 才能如此感受<br>只能將武器轉向自己 失去了任何動力<br>這樣下去該如何…… 呼吸</p><p>想消失的每一天<br>我們都活在生活的牢籠裡面<br>明明是無力改變的現實<br>卻必須獨自前進 黎明的草原<br>讓 難受的 痛苦的 全都<br>悶在心裡面</p><p>墜落了 卻依然忙碌著<br>崩潰在邊緣的心忘記了快樂<br>光暈下飄動的圈驅散不了心中的雨</p><p>風輕撫著傷 你觸碰著我<br>挑動著毫無知覺的慾<br>活著的慾望被擊碎了嗎？<br>治療著無底深淵的鬱<br>傳遞的溫暖被吞噬了嗎？</p><p>不是在社會中 才能如此感受<br>只能將文字刺向我心 失去了任何動力<br>這樣下去該如何…… 呼吸</p><p>想消失的每一天<br>我們都活在生活的牢籠裡面<br>明明是無力改變的世界<br>卻必須獨自前進 黎明的草原<br>讓 難受的 痛苦的 全都<br>悶在心裡面</p><p>刺向心裡面</p><p>消失不見</p><p>墜落深淵</p></div>]]>
       </content:encoded>
     </item>
   </channel>
