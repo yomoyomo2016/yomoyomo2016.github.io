@@ -6,9 +6,24 @@
     <description>.w.</description>
     <language>zh-TW</language>
     <copyright>All rights reserved 2026, よも</copyright>
-    <lastBuildDate>Sun, 22 Nov 2026 21:59:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:50:45 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <atom:link href="https://yomo-kawaii.idv.tw/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>關於我ㄉ部落格文章</title>
+      <link>https://yomo-kawaii.idv.tw/2026/11/27/%E9%97%9C%E6%96%BC%E6%88%91%E3%84%89%E9%83%A8%E8%90%BD%E6%A0%BC%E6%96%87%E7%AB%A0/</link>
+      <description>部落格文章（與他們的產地）</description>
+      <author>よも</author>
+      <category domain="https://yomo-kawaii.idv.tw/categories/BlogBlog/">BlogBlog</category>
+      <category domain="https://yomo-kawaii.idv.tw/tags/%E7%A9%BA%E9%96%93/">空間</category>
+      <category domain="https://yomo-kawaii.idv.tw/tags/%E8%A7%80%E7%9C%BE/">觀眾</category>
+      <category domain="https://yomo-kawaii.idv.tw/tags/%E9%83%A8%E8%90%BD%E6%A0%BC/">部落格</category>
+      <category domain="https://yomo-kawaii.idv.tw/tags/Hexo/">Hexo</category>
+      <pubDate>Thu, 26 Nov 2026 19:22:12 GMT</pubDate>
+      <content:encoded>
+        <![CDATA[<div class="note green"><p>這是我在「<a href="https://blogblog.club/party/">BlogBlog 同樂會 - 2026 年 11 月</a>」的投稿文章。本月主題是「<a href="https://blog.giveanornot.com/blogblogparty-blog-posts">部落格文章（與他們的產地）</a>」，由 <a href="https://blog.giveanornot.com/">資工小廢物 - JN</a> 主持。如果你有自己的部落格，歡迎一起來參加！</p></div><!-- 顏色: pink / yellow / blue / green / purple / light --><h2 id="開始的原因"><a href="#開始的原因" class="headerlink" title="開始的原因"></a>開始的原因</h2><p>一開始是在 Mastodon 看到 JN 的部落格，詳細各位可以去看看我的<a href="https://yomo-kawaii.idv.tw/2026/09/30/%E6%AD%A1%E8%BF%8E%E4%BE%86%E5%88%B0%E5%85%A8%E6%96%B0%E9%96%8B%E5%BC%B5%E7%9A%84%E5%B0%8F%E7%AA%A9/">第一篇文章</a></p><span class="mask 1" type="theme">JN 宇宙誕生 (X)</span><p>和使用聯邦宇宙的平台一樣，開始架設部落格也是想要試圖逃離大型的社群平台，擁有屬於自己的空間，讓我個人的作品有新的地方可以放置，並把一些之前上課寫的摘要和作業也一起放進來，某種程度上也是希望自己能夠有更多文字產出吧 (無論是 Memo、文章、心得、日記還是小說或歌詞)</p><h2 id="部落格的生產過程"><a href="#部落格的生產過程" class="headerlink" title="部落格的生產過程"></a>部落格的生產過程</h2><p>這個部落格是使用 Hexo 架設，是用指令來編輯、生成 html 和網站的一個系統 (所以我還是完全不懂程式碼 ww)，當時尋找了許多不同的主題，想找比較可愛一點的風格，最後決定使用現在這個貓貓 theme~</p><p>選擇了主題之後，花了很多時間靠 gemini 來修改成想要的版面，主頁也新增了許多區域 (歌詞、電郵訂閱等等)，畢竟是自己的空間，還是想要用好一點再公開 (??</p><p>寫出一篇文章，首先要先在電腦的終端機讀取網站資料夾，然後打指令生成一篇新文章，在編輯完文章之後再打指令生成、公開到 github 上，通常我在發布前也會先打預覽指令在電腦上面確認文章的顯示有沒有問題</p><p>至於文章是怎麼編輯的呢?<br>在這篇文章之前居然是用 VS code 寫的 www<br>因為在佈置版面和網站的時候就有用到 VS code，所以寫文章的時候就順勢拿來用了，目前剛換成用 Obsidian 來寫，在調文章屬性方面真的方便很多，終於不用每次都要自己寫成 Markdown 格式了，如果有其他推薦適合用來寫 blog 的軟體也歡迎跟我說!!</p><h2 id="為什麼懶得更新"><a href="#為什麼懶得更新" class="headerlink" title="為什麼懶得更新?"></a>為什麼懶得更新?</h2>]]>
+      </content:encoded>
+    </item>
     <item>
       <title>みみん的第一張專輯♡</title>
       <link>https://yomo-kawaii.idv.tw/2026/11/23/%E3%81%BF%E3%81%BF%E3%82%93%E7%9A%84%E7%AC%AC%E4%B8%80%E5%BC%B5%E5%B0%88%E8%BC%AF%E2%99%A1/</link>
@@ -324,22 +339,6 @@
       <pubDate>Thu, 14 Nov 2024 21:29:00 GMT</pubDate>
       <content:encoded>
         <![CDATA[<div class="lyrics-layout"><p>想消失的每一天<br>我們都在生活的牢籠裡面<br>明明是無力改變的現實<br>卻必須獨自前進 黎明的草原<br>讓 難受的 痛苦的 全都<br>悶在心裡面</p><p>墜落了 卻依然偽裝著<br>蜷縮在角落的心早已冰冷了<br>地平線上的光 驅散不了心中的雨</p><p>風輕撫著傷 你觸碰著我<br>挑動著躁動不安的慾<br>活著的慾望被誘惑了嗎？<br>治療著四分五裂的鬱<br>傳遞的溫暖被吸收了嗎？</p><p>僅是在幻想中 才能如此感受<br>只能將武器轉向自己 失去了任何動力<br>這樣下去該如何…… 呼吸</p><p>想消失的每一天<br>我們都活在生活的牢籠裡面<br>明明是無力改變的現實<br>卻必須獨自前進 黎明的草原<br>讓 難受的 痛苦的 全都<br>悶在心裡面</p><p>墜落了 卻依然忙碌著<br>崩潰在邊緣的心忘記了快樂<br>光暈下飄動的圈驅散不了心中的雨</p><p>風輕撫著傷 你觸碰著我<br>挑動著毫無知覺的慾<br>活著的慾望被擊碎了嗎？<br>治療著無底深淵的鬱<br>傳遞的溫暖被吞噬了嗎？</p><p>不是在社會中 才能如此感受<br>只能將文字刺向我心 失去了任何動力<br>這樣下去該如何…… 呼吸</p><p>想消失的每一天<br>我們都活在生活的牢籠裡面<br>明明是無力改變的世界<br>卻必須獨自前進 黎明的草原<br>讓 難受的 痛苦的 全都<br>悶在心裡面</p><p>刺向心裡面</p><p>消失不見</p><p>墜落深淵</p></div>]]>
-      </content:encoded>
-    </item>
-    <item>
-      <title>置頂心</title>
-      <link>https://yomo-kawaii.idv.tw/2024/08/21/%E7%BD%AE%E9%A0%82%E5%BF%83/</link>
-      <description>
-        <![CDATA[<div class="lyrics-layout">
-
-<p>太過輕鬆的加入按鈕<br>輕輕地追蹤「好友」<br>人類的演算法真讓人不自在<br>脫離寂寞的機械反應<br>默默地封閉靈魂（上鎖）<br>太多被限制的情緒（掙扎）</p>
-<p>真正的自我 今天也<br>藏身於哪個]]>
-      </description>
-      <author>よも</author>
-      <category domain="https://yomo-kawaii.idv.tw/categories/%E6%AD%8C%E8%A9%9E/">歌詞</category>
-      <pubDate>Tue, 20 Aug 2024 16:00:00 GMT</pubDate>
-      <content:encoded>
-        <![CDATA[<div class="lyrics-layout"><p>太過輕鬆的加入按鈕<br>輕輕地追蹤「好友」<br>人類的演算法真讓人不自在<br>脫離寂寞的機械反應<br>默默地封閉靈魂（上鎖）<br>太多被限制的情緒（掙扎）</p><p>真正的自我 今天也<br>藏身於哪個平台中？</p><p>即使自己都還不了解自己<br>迷茫 煩惱 自我介紹的心急<br>希望暴露一切活下去<br>總是輸入中的我<br>卻又敗給恐懼</p><p>不要看著我啊 不要看著我啊<br>在想些什麼？ 全都不知道啊<br>沒有人會想看到這樣的我啊<br>喜歡的事物也罷 討厭的事物也罷<br>朋友不是工作所以別來應徵吧</p><p>同坑 #現在正在……（生活著）</p><p>太過沉重的發送貼文<br>輕輕地追蹤「他人」<br>模組的社交法真讓人不自在<br>化為機械的寂寞反應<br>默默地封閉靈魂（上鎖）<br>太多被消失的思緒（下沉）</p><p>真正的自我 明天也<br>藏身於哪個舞台中？</p><p>即使自己都還隱藏著自己<br>迷茫 煩惱 如此的小心翼翼<br>害怕暴露一切活下去<br>總是猶豫中的我<br>卻又渴望勇氣</p><p>不要看著我啊 不要看著我啊<br>在想些什麼？ 我也不知道啊<br>沒有人會理解像這樣的我啊<br>喜歡的事物也罷 討厭的事物也罷<br>朋友不是工作所以別來應徵吧</p><p>冰冷的介面正推送<br>充滿廣告的自我<br>哪個人格都無所謂<br>溫暖的資本需要積累</p><p>請看著我吧 請看著我吧<br>在想些什麼？ 想傳遞出去啊<br>渴望有人會想看到這樣的我啊<br>我喜歡孤獨也罷 我討厭孤獨也罷<br>我就是我自己所以請瞭解我吧</p><p>同坑：現在正在……（呼吸著）</p></div>]]>
       </content:encoded>
     </item>
   </channel>
