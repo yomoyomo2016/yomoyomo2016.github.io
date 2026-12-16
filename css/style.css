@@ -4939,3 +4939,37 @@ blockquote.friends-desc::before {
   margin-left: auto !important;
   margin-right: auto !important;
 }
+/* 便利貼最後一則去掉虛線分隔，並消除多餘段落間距 */
+#sidebar-sticky-notes .sticky-note-item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+#sidebar-sticky-notes .sticky-note-body p {
+  margin: 0 0 6px 0;
+}
+#sidebar-sticky-notes .sticky-note-body p:last-child {
+  margin-bottom: 0;
+}
+/* 防左右超框：強制長網址、長單字自動換行，圖片不超出 */
+#sidebar-sticky-notes .sticky-note-body {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
+  max-width: 100%;
+}
+#sidebar-sticky-notes .sticky-note-body img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+/* 防上下過長：電腦與手機版皆限制最大高度，超出則卡片內捲動 */
+#sidebar-sticky-notes .sidebar-card-content {
+  max-height: 280px;
+  overflow-y: auto;
+}
+@media screen and (max-width: 768px) {
+  #sidebar-sticky-notes .sidebar-card-content {
+    max-height: 220px;
+  }
+}
